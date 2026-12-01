@@ -1,0 +1,16 @@
+{
+  "name": "ipd-phc-automation-testing",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "npm run test:all",
+    "test:all": "playwright test",
+    "test:read-only": "playwright test",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "latest",
+    "dotenv": "latest"
+  }
+}
+
